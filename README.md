@@ -63,7 +63,7 @@ docker compose up -d neo4j
 Neo4j Browser is available at:
 
 ```text
-http://localhost:7474
+http://localhost:7475
 ```
 
 Bolt is exposed on:
